@@ -1,0 +1,140 @@
+*{ box-sizing: border-box;
+     font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      margin: 0;
+       padding: 0; 
+    }
+
+body {
+      background: linear-gradient(135deg, #f3e5d5 0%, #dfc2a3 100%);
+       display: flex;
+        justify-content: center;
+         align-items: center;
+          min-height: 100vh;
+           padding: 20px;
+         }
+
+#mainDiv{
+    width: 100%;
+    max-width: 420px;
+}
+
+.login-card {
+     background-color: #fffcf9;
+      border-top: 6px solid #854e39;
+        border-radius: 16px;
+         padding: 40px 35px;
+         box-shadow: 0 15px 35px rgba(56, 18, 16, 0.12);
+         display: flex;
+          flex-direction: column;
+           gap: 20px;
+         }
+
+.header {
+     text-align: center;
+      margin-bottom: 5px;
+     }
+
+h1 { 
+    color: #381210;
+     font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 6px;
+     }
+
+.subtitle { 
+    color: #854e39;
+     font-size: 14px;
+     }
+
+.input-group {
+    display: flex;
+     flex-direction: column;
+      gap: 8px; 
+    }
+
+label { color: #381210;
+     font-weight: 600;
+      font-size: 14px;
+     }
+
+input[type="email"], input[type="password"] { 
+    width: 100%;
+     padding: 12px 14px; 
+     background-color: #faf5f0; 
+      border: 1.5px solid #d5b49f;
+       border-radius: 8px;
+        font-size: 15px;
+         color: #381210;
+         outline: none;
+          transition: all 0.25s ease;
+         }
+
+input[type="email"]:focus, input[type="password"]:focus {
+     background-color: #ffffff;
+      border-color: #854e39;
+      box-shadow: 0 0 0 4px rgba(133, 78, 57, 0.12); 
+     }
+
+.form-options {
+     display: flex;
+     justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+     }
+
+.remember-me {
+     display: flex;
+      align-items: center; 
+      gap: 6px; 
+      font-weight: 500;
+       cursor: pointer; 
+    }
+
+input[type="checkbox"] {
+     accent-color: #854e39; 
+      width: 15px;
+       height: 15px;
+       cursor: pointer;
+     }
+
+.forgot-link, .signup-text a { 
+    color: #854e39;
+     text-decoration: none;
+     font-weight: 600; 
+}
+
+.forgot-link:hover, .signup-text a:hover {
+     text-decoration: underline;
+     color: #381210; 
+}
+
+button { 
+    width: 100%;
+     padding: 13px;
+      background-color: #854e39;
+       color: #ffffff;
+        border: none;
+        border-radius: 8px;
+         font-size: 16px;
+          font-weight: 600;
+           cursor: pointer; 
+           box-shadow: 0 4px 12px rgba(133, 78, 57, 0.25);
+            transition: all 0.25s ease;
+         }
+
+button:hover { 
+    background-color: #5c3121;
+     transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(133, 78, 57, 0.35); 
+    }
+
+button:active { 
+    transform: translateY(0); 
+ }
+
+.signup-text {
+     text-align: center;
+      font-size: 14px;
+       color: #6b4c3e;
+        margin-top: 5px;
+     }
